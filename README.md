@@ -1,5 +1,7 @@
 # The topology of the recurrent and transient sets of homogeneous random walks
 
+Zenodo: [doi:10.5281/zenodo.24281976](https://doi.org/10.5281/zenodo.24281976) (all versions).
+
 Yitzchak Shmalo, Einstein Institute of Mathematics, The Hebrew University of Jerusalem.
 
 Each point a of a simplex A defines the random walk on a finitely generated abelian group that takes the i-th step of
