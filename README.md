@@ -20,7 +20,7 @@ part Z^n of the group.
 
 ## Contents
 
-- `paper/main.tex`, `paper/main.pdf`: the paper.
+- `paper/main.tex`, [`paper/main.pdf`](paper/main.pdf) ([Zenodo version](https://doi.org/10.5281/zenodo.24281977)): the paper.
 - `code/check_nerve.py`: for random step sets with no zero step and rank at least 3, builds the cover of R by the
   polytopes C_V, decides every intersection by linear programming, and compares the Betti numbers of the nerve with
   those of the line-plane graph. `python check_nerve.py 300 1`.
